@@ -1,0 +1,18 @@
+[package]
+name = "my-voting-app"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+description = "Backend microchain Voting App using Linera SDK"
+license = "MIT"
+
+# Optional: binary crate (service)
+[lib]
+name = "my_voting_app"
+path = "src/lib.rs"
+
+# Dependencies for Linera
+[dependencies]
+linera-sdk = "0.2"       # Core Linera SDK (replace with latest version)
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
